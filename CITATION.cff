@@ -1,0 +1,42 @@
+cff-version: "1.2.0"
+message: "Please cite this version of the formalization when using these proofs. The companion preprint is listed below."
+type: software
+title: "Non-coverability of the honeycomb at spacing 2/√39 — Lean 4 formalization"
+version: "2.0.0"
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/yeezy888/honeycomb39-lean"
+authors:
+  - family-names: Ye
+    given-names: Zi
+    orcid: "https://orcid.org/0009-0005-2698-2932"
+    affiliation: "Shanghai Advanced Institute of Finance, Shanghai Jiao Tong University"
+  - family-names: Tao
+    given-names: Weiqi
+    orcid: "https://orcid.org/0009-0002-1121-4015"
+    affiliation: "Shanghai Center for Mathematical Sciences, Fudan University"
+abstract: >-
+  A Lean 4 proof of non-coverability at spacing 2/√39. A periodic packing
+  attains a limiting covered fraction of 25/26. For arbitrary packings the
+  upper limiting covered fraction in the specified blocks is at most 75√3/131.
+keywords:
+  - discrete geometry
+  - honeycomb
+  - disk packing
+  - coin covering
+  - Lean 4
+  - formal verification
+references:
+  - type: article
+    status: preprint
+    title: "Non-coverability of the honeycomb at spacing 2/√39"
+    authors:
+      - family-names: Ye
+        given-names: Zi
+        orcid: "https://orcid.org/0009-0005-2698-2932"
+      - family-names: Tao
+        given-names: Weiqi
+        orcid: "https://orcid.org/0009-0002-1121-4015"
+    year: 2026
+    doi: 10.5281/zenodo.25285014
+    url: "https://doi.org/10.5281/zenodo.25285014"

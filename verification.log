@@ -1,0 +1,67 @@
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+Checking Honeycomb39
+'Honey.packing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.not_coverable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StatementCheck
+'honeycomb39_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Density
+'Honey.Block.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rectangle
+Checking Orbit
+Checking Pattern
+Checking Frequency
+Checking Audit
+'Honey.Tables.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.touch_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Short.checked' depends on axioms: [propext, Quot.sound]
+'Honey.close_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.near_le_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.cap_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.cap_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.cell_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.packing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.not_coverable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'honeycomb39_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Orbit.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Orbit.at_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Orbit.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Orbit.congruences_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Orbit.contact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.window_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.count_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.mem_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.rectangle_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.rectangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.rectangle_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Pattern.same_class' depends on axioms: [propext, Quot.sound]
+'Honey.Pattern.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Pattern.central_card' depends on axioms: [propext, Quot.sound]
+'Honey.Pattern.central_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Pattern.central_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Pattern.repeated_pair' depends on axioms: [propext, Quot.sound]
+'Honey.Pattern.covered_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.periodic_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.periodic_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.periodic_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.periodic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.alpha_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.alpha_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.alpha_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Audit
+replaying Frequency
+replaying Pattern
+replaying Orbit
+replaying Rectangle
+replaying Density
+replaying StatementCheck
+replaying Honeycomb39
+replaying Audit with --fresh
+Verified non-coverability, orbit and contacts, area and deficits, periodic packing and bounds on alpha

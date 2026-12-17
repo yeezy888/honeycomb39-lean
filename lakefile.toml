@@ -1,5 +1,5 @@
 name = "honeycomb39"
-version = "2.0.0"
+version = "2.1.0"
 defaultTargets = ["Honeycomb39"]
 
 [[require]]
@@ -9,4 +9,4 @@ rev = "v4.31.0"
 
 [[lean_lib]]
 name = "Honeycomb39"
-roots = ["Honeycomb39", "StatementCheck", "Density", "Rectangle", "Orbit", "Pattern", "Frequency", "Audit"]
+roots = ["Honeycomb39", "StatementCheck", "Density", "Rectangle", "Orbit", "Pattern", "Frequency", "FullTriangle", "TriangleParity", "Sweep", "SweepOrder", "SweepLabels", "SweepRank", "SweepCount", "ShortCount", "LensIntegral", "LensArea", "Area78", "Bounds78", "Consequences78", "Statement78", "Article78", "Audit"]

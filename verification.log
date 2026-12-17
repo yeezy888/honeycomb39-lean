@@ -1,4 +1,5 @@
 Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+Checking 23 modules with --trust=0
 Checking Honeycomb39
 'Honey.packing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Honey.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -12,6 +13,21 @@ Checking Rectangle
 Checking Orbit
 Checking Pattern
 Checking Frequency
+Checking FullTriangle
+Checking TriangleParity
+Checking Sweep
+Checking SweepOrder
+Checking SweepLabels
+Checking SweepRank
+Checking SweepCount
+Checking ShortCount
+Checking LensIntegral
+Checking LensArea
+Checking Area78
+Checking Bounds78
+Checking Consequences78
+Checking Statement78
+Checking Article78
 Checking Audit
 'Honey.Tables.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Honey.full' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -55,7 +71,71 @@ Checking Audit
 'Honey.Block.alpha_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Honey.Block.alpha_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Honey.Block.alpha_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Short.triangle_table' depends on axioms: [propext, Quot.sound]
+'Honey.Short.no_full_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Parity.mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Parity.even_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Parity.two_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Parity.two_colours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Parity.one_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Parity.no_full_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Sweep.order_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Sweep.no_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Sweep.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Sweep.next_dart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Sweep.face_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Sweep.weighted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.short_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.short_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.all_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.halfLens_at_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.halfLens_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.segment_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.segment_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.cells_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.count_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.rectangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.mem_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.omitted_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.deficit_1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.deficit_1514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Refined.deficit_25000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.alpha_upper_78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Block.alpha_bounds_78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'honeycomb_77_78_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.mem_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.card_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.packing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.fraction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.rates_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.alpha_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.limsup_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.finite_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.missed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.periodic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Honey.Article.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom audit passed for 90 targets
 replaying Audit
+replaying Article78
+replaying Statement78
+replaying Consequences78
+replaying Bounds78
+replaying Area78
+replaying LensArea
+replaying LensIntegral
+replaying ShortCount
+replaying SweepCount
+replaying SweepRank
+replaying SweepLabels
+replaying SweepOrder
+replaying Sweep
+replaying TriangleParity
+replaying FullTriangle
 replaying Frequency
 replaying Pattern
 replaying Orbit
@@ -63,5 +143,6 @@ replaying Rectangle
 replaying Density
 replaying StatementCheck
 replaying Honeycomb39
+Replaying Audit with all its imports in a fresh environment
 replaying Audit with --fresh
-Verified non-coverability, orbit and contacts, area and deficits, periodic packing and bounds on alpha
+Verified both scales, Cartesian windows, finite area and deficits, 25/26 <= alpha <= 77/78, and liminf missed >= 1/78.

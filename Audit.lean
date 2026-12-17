@@ -1,3 +1,6 @@
+import Article78
+import FullTriangle
+import Statement78
 import Frequency
 import Orbit
 import StatementCheck
@@ -44,3 +47,53 @@ import StatementCheck
 #print axioms Honey.Block.alpha_lower
 #print axioms Honey.Block.alpha_upper
 #print axioms Honey.Block.alpha_bounds
+
+#print axioms Honey.Short.triangle_table
+#print axioms Honey.Short.no_full_triangle
+#print axioms Honey.Parity.mod_three
+#print axioms Honey.Parity.even_pair
+#print axioms Honey.Parity.two_lengths
+#print axioms Honey.Parity.two_colours
+#print axioms Honey.Parity.one_colour
+#print axioms Honey.Parity.no_full_triangle
+#print axioms Honey.Sweep.order_ne
+#print axioms Honey.Sweep.no_vertex
+#print axioms Honey.Sweep.transport
+#print axioms Honey.Sweep.next_dart
+#print axioms Honey.Sweep.face_rank
+#print axioms Honey.Sweep.weighted_count
+#print axioms Honey.Refined.allocation
+#print axioms Honey.Refined.short_degree
+#print axioms Honey.Refined.short_count
+#print axioms Honey.Refined.all_count
+#print axioms Honey.Refined.halfLens_at_R
+#print axioms Honey.Refined.halfLens_gap
+#print axioms Honey.Refined.segment_near
+#print axioms Honey.Refined.segment_far
+#print axioms Honey.Refined.cells_bound
+#print axioms Honey.Refined.union_bound
+#print axioms Honey.Refined.count_area
+#print axioms Honey.Refined.rectangle_bound
+#print axioms Honey.Refined.mem_omitted
+#print axioms Honey.Refined.omitted_liminf
+#print axioms Honey.Refined.deficit_1000
+#print axioms Honey.Refined.deficit_1514
+#print axioms Honey.Refined.deficit_25000
+#print axioms Honey.Block.alpha_upper_78
+#print axioms Honey.Block.alpha_bounds_78
+#print axioms honeycomb_77_78_cartesian
+
+#print axioms Honey.Article.mem_W
+#print axioms Honey.Article.card_W
+#print axioms Honey.Article.packing_iff
+#print axioms Honey.Article.count_eq
+#print axioms Honey.Article.fraction_eq
+#print axioms Honey.Article.rates_eq
+#print axioms Honey.Article.alpha_eq
+#print axioms Honey.Article.finite_bound
+#print axioms Honey.Article.limsup_bound
+#print axioms Honey.Article.finite_example
+#print axioms Honey.Article.missed_bound
+#print axioms Honey.Article.periodic_witness
+#print axioms Honey.Article.bounds
+#print axioms Honey.Article.comparison
